@@ -1,0 +1,9 @@
+streamlit
+pandas
+scikit-learn
+plotly
+wordcloud
+matplotlib
+transformers
+torch
+llama-cpp-python
